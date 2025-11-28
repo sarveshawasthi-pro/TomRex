@@ -1,0 +1,107 @@
+import React from 'react';
+import { View, Text, FlatList, Image, Modal, TouchableOpacity } from 'react-native';
+import { widthPercentageToDP as wp, heightPercentageToDP as hp } from 'react-native-responsive-screen';
+import FormatDateTime from '../../functional/date-time-formatter'
+
+const PositiveIncidentModal = ({ showModal, onClose, PositiveIncident, navigation }) => {
+    let kioskPositiveIncidents = [];
+    kioskPositiveIncidents.push(PositiveIncident)
+
+   const navigateTo = (navigation) => {
+        onClose()
+        navigation.navigate('PositiveIncidents')
+    }
+    return (
+        <Modal visible={showModal}
+            transparent={true}>
+            <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center' }}>
+                <View style={{ height: hp('70%'), width: wp('85%'), backgroundColor: '#FFFFFF', borderRadius: 5 }}>
+                    <View style={{ height: hp('10%'), flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingLeft: '5%', backgroundColor: '#2196F3', borderTopLeftRadius: 5, borderTopRightRadius: 5 }}>
+                        <Text style={{ fontSize: hp('2.6%'), fontWeight: "bold", color: '#FFFFFF' }}>
+                            PIR Details
+                        </Text>
+                        <TouchableOpacity onPress={() => onClose()}>
+                                    <Image source={require('../../../../assets/images/close.png')} style={{ height: hp('5%'), width: wp('4%'), resizeMode: 'contain', marginRight: '6%' }} />
+                                </TouchableOpacity>
+                    </View>
+                    <View style={{ height: hp('50.5%'), backgroundColor: 'transparent', paddingTop: '2%' }}>
+                        <FlatList data={kioskPositiveIncidents}
+                            contentContainerStyle={{ flexGrow: 1 }}
+                            keyExtractor={(item, index) => index.toString()}
+                            renderItem={({ item, index }) => {
+                                return (<View>
+                                    <View style={{ flexDirection: 'row', width: wp('85%'), backgroundColor: '#F3F3F3', paddingVertical: '3%' }}>
+                                        <View style={{ height: 'auto', width: wp('39%'), alignItems: 'flex-start', justifyContent: 'flex-start', paddingLeft: '5%', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                Incident Date:
+                                        </Text>
+                                        </View>
+                                        <View style={{ height: 'auto', width: wp('45%'), alignItems: 'flex-start', justifyContent: 'flex-start', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                <FormatDateTime date={item.IncidentDateTime} format={"MM/DD/YYYY"} /> <FormatDateTime date={item.EndDate} format={"hh:mm A"} />
+                                            </Text>
+                                        </View>
+                                    </View>
+                                    <View style={{ flexDirection: 'row', width: wp('85%'), backgroundColor: 'transparent', paddingVertical: '3%' }}>
+                                        <View style={{ height: 'auto', width: wp('39%'), alignItems: 'flex-start', justifyContent: 'flex-start', paddingLeft: '5%', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                Incident Type:
+                                        </Text>
+                                        </View>
+                                        <View style={{ height: 'auto', width: wp('45%'), alignItems: 'flex-start', justifyContent: 'flex-start', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                {item.IncidentType}
+                                            </Text>
+                                        </View>
+                                    </View>
+                                    <View style={{ flexDirection: 'row', width: wp('85%'), backgroundColor: '#F3F3F3', paddingVertical: '3%' }}>
+                                        <View style={{ height: 'auto', width: wp('39%'), alignItems: 'flex-start', justifyContent: 'flex-start', paddingLeft: '5%', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                Reported By:
+                                        </Text>
+                                        </View>
+                                        <View style={{ height: 'auto', width: wp('45%'), alignItems: 'flex-start', justifyContent: 'flex-start', backgroundColor: 'transparent' }}>
+                                            <Text>
+                                                {item.ReportingStaff}
+                                            </Text>
+                                        </View>
+                                    </View>
+                                    <View style={{  width: wp('85%'), backgroundColor: '#fff', paddingVertical: '3%'}}>
+                                        <View style={{ alignItems:'flex-start',marginHorizontal:'5%',paddingVertical:'1%',paddingBottom:'2%'}}>
+                                            <Text style={{ fontWeight: 'bold' }}>
+                                                Description:
+                                        </Text>
+                                        </View>
+                                        <View style={{ paddingHorizontal:wp('4%')}}>
+                                            <Text>
+                                                {item.IncidentDescription}
+                                            </Text>
+                                        </View>
+                                    </View>
+                                </View>)
+                            }}>
+
+                        </FlatList>
+                    </View>
+                    <View style={{ height: hp('9.5%'), flexDirection: 'row', backgroundColor: 'transparent', alignItems: 'center', justifyContent: 'flex-end', borderTopWidth: 0.3, borderTopColor: '#D6D6D6' }}>
+                        <TouchableOpacity style={{ height: '52%', width: '20%', flexDirection: 'row', backgroundColor: '#2196F3', alignItems: 'center', justifyContent: 'center', marginRight: '4%', borderRadius: 6 }}
+                            onPress={() => navigateTo(navigation)}>
+                            <Text style={{ fontSize: hp('2%'), marginLeft: '4%', marginBottom: '3%', backgroundColor: 'transparent', color: '#FFFFFF' }}>
+                                Go
+                            </Text>
+                            <Image source={require('../../../../assets/images/right-arrow.png')} style={{ height: hp('3%'), width: wp('3.5%'), resizeMode: 'contain', marginLeft: '8%', backgroundColor: 'transparent' }} />
+                        </TouchableOpacity>
+                        <TouchableOpacity style={{ height: '52%', width: '20%', backgroundColor: '#6C757D', alignItems: 'center', justifyContent: 'center', marginRight: '4%', borderRadius: 6 }} onPress={() => onClose()}>
+                            <Text style={{ fontSize: hp('2%'), color: '#FFFFFF' }}>
+                                Close
+                            </Text>
+                        </TouchableOpacity>
+                    </View>
+                </View>
+            </View>
+        </Modal>
+
+    )
+}
+
+export default PositiveIncidentModal;

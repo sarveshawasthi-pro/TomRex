@@ -1,0 +1,36 @@
+buildscript {
+    ext {
+        minSdkVersion = 24
+        targetSdkVersion = 35
+        compileSdkVersion = 35
+        appCompatVersion = "1.4.2"
+        googlePlayServicesLocationVersion = "21.0.1"
+        buildToolsVersion = "36.0.0"
+        ndkVersion = "27.1.12297006"
+        kotlinVersion = "2.1.20"
+    }
+    repositories {
+        google()
+        mavenCentral()
+        maven { url("${project(':react-native-background-geolocation').projectDir}/libs") }
+        maven { url("${project(':react-native-background-fetch').projectDir}/libs") }
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath 'com.google.gms:google-services:4.4.1'
+
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url("${project(':react-native-background-geolocation').projectDir}/libs") }
+        maven { url("${project(':react-native-background-fetch').projectDir}/libs") }
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"

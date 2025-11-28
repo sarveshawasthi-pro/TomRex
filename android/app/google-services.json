@@ -1,0 +1,71 @@
+{
+  "project_info": {
+    "project_number": "375565994492",
+    "project_id": "totaloffendermanagement",
+    "storage_bucket": "totaloffendermanagement.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375565994492:android:3159b0d56ab496505c8a79",
+        "android_client_info": {
+          "package_name": "com.tomrex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "375565994492-2b7ckm4jp77aecj6mthb6unurdmfgl33.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomrex",
+            "certificate_hash": "335868cf8f14b606ef3e355abbe9e1cdc7c94168"
+          }
+        },
+        {
+          "client_id": "375565994492-f7vv8cse1i38u08ji0kpjl2vvpr35sku.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomrex",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "375565994492-r36cqqmmobu39otg7qtrip5rs9pa5fir.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tomrex",
+            "certificate_hash": "0ac3f0ba60190674ef96e578c87e8010de1f1f07"
+          }
+        },
+        {
+          "client_id": "375565994492-0642f49la7bhtmqgf09t9gh9j0e66vih.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqG-tNgI9hX9J-eYqeys4c8X7DtvK-Y_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "375565994492-0642f49la7bhtmqgf09t9gh9j0e66vih.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "375565994492-icppi3su6kdh84d7l2m001gd11o7pem6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.altinc.tomrex",
+                "app_store_id": "1601647281"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

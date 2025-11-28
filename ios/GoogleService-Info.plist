@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>375565994492-icppi3su6kdh84d7l2m001gd11o7pem6.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.375565994492-icppi3su6kdh84d7l2m001gd11o7pem6</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>375565994492-2b7ckm4jp77aecj6mthb6unurdmfgl33.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAX22nT3-RpPrP0NiWfzmHF6w1n3l34vmE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>375565994492</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>net.altinc.tomrex</string>
+	<key>PROJECT_ID</key>
+	<string>totaloffendermanagement</string>
+	<key>STORAGE_BUCKET</key>
+	<string>totaloffendermanagement.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:375565994492:ios:c177aa26370ef2175c8a79</string>
+</dict>
+</plist>
